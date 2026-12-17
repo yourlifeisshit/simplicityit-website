@@ -20,39 +20,45 @@
 <meta name="twitter:card" content="summary_large_image">
 <link rel="preload" href="/assets/fonts/sora-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="/assets/fonts/sora-latin-700-normal.woff2" as="font" type="font/woff2" crossorigin>
-<style>
-@font-face{font-family:'Sora';font-style:normal;font-weight:400;font-display:swap;src:url(/assets/fonts/sora-latin-400-normal.woff2) format('woff2')}
-@font-face{font-family:'Sora';font-style:normal;font-weight:600;font-display:swap;src:url(/assets/fonts/sora-latin-600-normal.woff2) format('woff2')}
-@font-face{font-family:'Sora';font-style:normal;font-weight:700;font-display:swap;src:url(/assets/fonts/sora-latin-700-normal.woff2) format('woff2')}
-*{box-sizing:border-box}
-html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
-body{margin:0;font-family:'Sora',system-ui,sans-serif;color:#0B2545;background:#fff}
-a{color:#1D5FC4}a:hover{color:#0B2545}
-a:focus-visible{outline:3px solid #5BB5F0;outline-offset:3px;border-radius:4px}
-.skip{position:absolute;left:-9999px;top:8px;background:#0B2545;color:#fff;padding:10px 16px;border-radius:8px;z-index:10}
-.skip:focus{left:8px}
-section[id]{scroll-margin-top:12px}
-@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
-</style>
+<link rel="stylesheet" href="/assets/site.css">
+<script defer src="/assets/site.js"></script>
 <meta name="robots" content="noindex">
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
-<div style="width: 100%; line-height: 1.5">
-<header style="display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 16px; padding: 20px 32px; max-width: 1216px; margin: 0 auto; box-sizing: border-box">
-<a href="/" style="display: flex; align-items: center; gap: 10px; text-decoration: none; color: #0B2545">
-<svg viewBox="0 0 64 64" width="40" height="40" role="img" aria-label="SimplicityIT logo mark">
-<rect width="64" height="64" rx="16" fill="#0B2545"/>
-<path d="M44 22 C 44 14, 20 14, 20 24 C 20 34, 44 30, 44 40 C 44 50, 20 50, 20 42" fill="none" stroke="#5BB5F0" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
-</svg>
-<span style="font-size: 22px; font-weight: 600; letter-spacing: -0.02em; color: #0B2545">Simplicity<span style="font-weight: 700; color: #1D5FC4">IT</span></span>
+<header class="site-header">
+<div class="wrap header-inner">
+<a href="/" class="logo" aria-label="SimplicityIT home">
+<svg viewBox="0 0 64 64" aria-hidden="true"><rect x="1" y="1" width="62" height="62" rx="16" fill="#0B2545" stroke="#5BB5F0" stroke-opacity=".45" stroke-width="2"/><path d="M44 22 C 44 14, 20 14, 20 24 C 20 34, 44 30, 44 40 C 44 50, 20 50, 20 42" fill="none" stroke="#5BB5F0" stroke-width="5.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+<span>Simplicity<b>IT</b></span>
 </a>
-<nav aria-label="Main" style="display: flex; flex-wrap: wrap; align-items: center; gap: 12px 28px; font-size: 15px"><a href="/services/" style="text-decoration: none; color: #0B2545">Services</a><a href="/projects/" style="text-decoration: none; color: #0B2545">Projects</a><a href="/#about" style="text-decoration: none; color: #0B2545">About</a><a href="/#contact" style="text-decoration: none; background: #1D5FC4; color: #FFFFFF; padding: 12px 22px; border-radius: 10px; font-weight: 600; min-height: 20px">Get in touch</a></nav>
+<button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav" aria-label="Menu"><span></span></button>
+<nav class="nav" id="site-nav" aria-label="Main">
+<ul><li><a href="/services/">Services</a></li><li><a href="/projects/">Projects</a></li><li><a href="/#about">About</a></li></ul>
+<a href="/#contact" class="btn btn-sky btn-sm">Get in touch</a>
+</nav>
+</div>
 </header>
 <main id="main">
-<section style="max-width: 760px; margin: 0 auto; padding: 96px 32px 120px; text-align: center"><div style="font-size: 14px; letter-spacing: 0.12em; text-transform: uppercase; color: #1D5FC4; font-weight: 700">Page not found</div><h1 style="margin: 12px 0 16px; font-size: clamp(30px, 4.5vw, 44px); font-weight: 700; line-height: 1.12">That page does not exist.</h1><p style="margin: 0 0 28px; font-size: 17px; line-height: 1.6; color: #34475E">It may have moved. Head back to the home page, or email us and we will point you in the right direction.</p><a href="/" style="text-decoration: none; background: #1D5FC4; color: #FFFFFF; padding: 16px 28px; border-radius: 10px; font-weight: 600">Back to home</a></section>
-</main>
-<footer style="border-top: 1px solid #D5E0EE"><div style="max-width: 1216px; margin: 0 auto; padding: 28px 32px; box-sizing: border-box; display: flex; flex-wrap: wrap; justify-content: space-between; gap: 12px 24px; font-size: 14px; color: #5A6B80"><div>&copy; 2026 SimplicityIT. All rights reserved.</div><div style="display: flex; flex-wrap: wrap; gap: 8px 20px"><a href="/services/" style="color: #5A6B80">Services</a><a href="/projects/" style="color: #5A6B80">Projects</a><a href="/privacy/" style="color: #5A6B80">Privacy notice</a><a href="mailto:info@simplicitytech.co.uk" style="color: #5A6B80">info@simplicitytech.co.uk</a></div></div></footer>
+<section class="page-hero">
+<div class="grid-bg" aria-hidden="true"></div>
+<div class="wrap prose center">
+<p class="eyebrow">Page not found</p>
+<h1>That page does not exist.</h1>
+<p>It may have moved. Head back to the home page, or email us and we will point you in the right direction.</p>
+<div class="actions"><a href="/" class="btn btn-sky">Back to home</a></div>
 </div>
+</section>
+</main>
+<footer class="site-footer">
+<div class="wrap footer-inner">
+<a href="/" class="logo" aria-label="SimplicityIT home">
+<svg viewBox="0 0 64 64" aria-hidden="true"><rect x="1" y="1" width="62" height="62" rx="16" fill="#0B2545" stroke="#5BB5F0" stroke-opacity=".45" stroke-width="2"/><path d="M44 22 C 44 14, 20 14, 20 24 C 20 34, 44 30, 44 40 C 44 50, 20 50, 20 42" fill="none" stroke="#5BB5F0" stroke-width="5.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+<span>Simplicity<b>IT</b></span>
+</a>
+<ul><li><a href="/services/">Services</a></li><li><a href="/projects/">Projects</a></li><li><a href="/privacy/">Privacy notice</a></li><li><a href="mailto:info@simplicitytech.co.uk">info@simplicitytech.co.uk</a></li></ul>
+<p class="copy">&copy; 2026 SimplicityIT. All rights reserved.</p>
+</div>
+</footer>
 </body>
 </html>
